@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maison Saffron — Restaurant</title>
+<meta name="description" content="Maison Saffron — cuisine méditerranéenne contemporaine.">
+<style>
+:root{--bg:#11100e;--card:#1b1916;--cream:#f4eee3;--muted:#b9b0a3;--gold:#c9a56a;--line:#332f29}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:Inter,Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:20px 6%;background:rgba(17,16,14,.82);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.06)}
+.logo{font-family:Georgia,serif;font-size:24px;letter-spacing:.06em}.logo span{color:var(--gold)}
+.navlinks{display:flex;gap:26px;font-size:14px;color:#ddd}.navlinks a:hover{color:var(--gold)}
+.btn{display:inline-block;padding:13px 21px;border:1px solid var(--gold);color:var(--cream);border-radius:2px;font-weight:600;font-size:14px}.btn.gold{background:var(--gold);color:#17130e}.btn:hover{transform:translateY(-1px)}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:120px 7% 70px;background:linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.78)),url('https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1800&q=85') center/cover}
+.eyebrow{color:var(--gold);letter-spacing:.22em;text-transform:uppercase;font-size:12px;font-weight:700}.hero h1{font:normal clamp(52px,9vw,100px)/.95 Georgia,serif;margin:20px 0}.hero p{max-width:650px;margin:0 auto 30px;color:#e2ddd5;font-size:18px}.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+section{padding:90px 7%}.intro{max-width:760px;margin:auto;text-align:center}.intro h2,.section-head h2{font:normal clamp(38px,5vw,58px)/1.05 Georgia,serif;margin:12px 0 18px}.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}.card{background:var(--card);border:1px solid var(--line);padding:28px}.card h3{font:normal 25px Georgia,serif;margin:0 0 8px}.price{color:var(--gold);font-weight:700}
+.menu{max-width:1000px;margin:auto}.menu-row{display:flex;gap:25px;justify-content:space-between;padding:20px 0;border-bottom:1px solid var(--line)}.menu-row h3{margin:0;font:normal 21px Georgia,serif}.menu-row p{margin:5px 0 0;color:var(--muted);font-size:14px}.menu-price{white-space:nowrap;color:var(--gold);font-weight:700}
+.gallery{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:14px;margin-top:40px}.gallery img{width:100%;height:280px;object-fit:cover}.gallery img:first-child{height:574px;grid-row:span 2}
+.contact{background:#171512}.contactbox{display:grid;grid-template-columns:1fr 1fr;gap:50px;max-width:1100px;margin:auto}.contact h2{font:normal 48px Georgia,serif;margin:0 0 18px}.info div{padding:15px 0;border-bottom:1px solid var(--line)}.info strong{display:block;color:var(--gold);font-size:12px;text-transform:uppercase;letter-spacing:.15em}
+footer{padding:28px 7%;display:flex;justify-content:space-between;color:#8f877c;border-top:1px solid var(--line);font-size:13px}
+@media(max-width:800px){.navlinks{display:none}.grid,.contactbox{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}.gallery img:first-child{height:280px;grid-row:auto}.gallery img{height:220px}section{padding:70px 6%}}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="#">MAISON <span>SAFFRON</span></a><div class="navlinks"><a href="#about">À propos</a><a href="#menu">Menu</a><a href="#gallery">Galerie</a><a href="#contact">Contact</a></div><a class="btn gold" href="#contact">Réserver</a></nav>
+
+<header class="hero">
+<div><div class="eyebrow">Cuisine méditerranéenne contemporaine</div><h1>Le goût,<br>autrement.</h1><p>Une table chaleureuse où les produits de saison rencontrent une cuisine moderne, généreuse et pleine de caractère.</p><div class="actions"><a class="btn gold" href="#menu">Découvrir le menu</a><a class="btn" href="#contact">Réserver une table</a></div></div>
+</header>
+
+<section id="about"><div class="intro"><div class="eyebrow">Notre histoire</div><h2>Une cuisine pensée pour être partagée.</h2><p class="muted">Maison Saffron propose une expérience simple et élégante : produits frais, recettes inspirées de la Méditerranée et assiettes préparées avec soin. Le menu évolue au fil des saisons.</p></div>
+<div class="grid"><div class="card"><h3>Produits frais</h3><p class="muted">Des ingrédients sélectionnés chaque jour auprès de producteurs locaux.</p></div><div class="card"><h3>Fait maison</h3><p class="muted">Des préparations réalisées sur place avec une attention particulière aux détails.</p></div><div class="card"><h3>Une vraie expérience</h3><p class="muted">Une ambiance élégante et décontractée, idéale pour dîner, célébrer ou se retrouver.</p></div></div></section>
+
+<section id="menu"><div class="section-head"><div class="eyebrow">À la carte</div><h2>Quelques incontournables</h2></div><div class="menu">
+<div class="menu-row"><div><h3>Burrata, tomates & basilic</h3><p>Huile d'olive extra vierge, pesto maison</p></div><div class="menu-price">75 DH</div></div>
+<div class="menu-row"><div><h3>Gambas grillées</h3><p>Citron confit, herbes fraîches, sauce vierge</p></div><div class="menu-price">120 DH</div></div>
+<div class="menu-row"><div><h3>Filet de bœuf</h3><p>Jus réduit, légumes rôtis, pommes grenaille</p></div><div class="menu-price">165 DH</div></div>
+<div class="menu-row"><div><h3>Pasta aux truffes</h3><p>Parmesan affiné, crème légère, truffe noire</p></div><div class="menu-price">135 DH</div></div>
+<div class="menu-row"><div><h3>Fondant chocolat</h3><p>Glace vanille, éclats de noisette</p></div><div class="menu-price">65 DH</div></div>
+</div></section>
+
+<section id="gallery"><div class="section-head"><div class="eyebrow">L'expérience</div><h2>À table.</h2></div><div class="gallery">
+<img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1100&q=85" alt="Plat du restaurant">
+<img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=85" alt="Salle du restaurant">
+<img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85" alt="Cuisine">
+<img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=800&q=85" alt="Plat">
+<img src="https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?auto=format&fit=crop&w=800&q=85" alt="Dessert">
+</div></section>
+
+<section id="contact" class="contact"><div class="contactbox"><div><div class="eyebrow">Réservation</div><h2>Votre table vous attend.</h2><p class="muted">Pour une réservation, une occasion spéciale ou toute question, contactez-nous directement.</p><a class="btn gold" href="https://wa.me/212600000000">Réserver sur WhatsApp</a></div><div class="info"><div><strong>Adresse</strong>12 Rue Exemple, Casablanca</div><div><strong>Téléphone</strong>+212 6 00 00 00 00</div><div><strong>Horaires</strong>Lun–Jeu 12:00–23:00 · Ven–Dim 12:00–00:00</div><div><strong>Email</strong>bonjour@maisonsaffron.ma</div></div></div></section>
+<footer><span>© 2026 Maison Saffron</span><span>Demo — contenu et coordonnées fictifs</span></footer>
+</body>
+</html>
